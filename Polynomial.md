@@ -25,6 +25,11 @@ Calculate derivative of polynomial:
 let d = poly.derivative  // P'(x) = 2 + 2x
 ```
 
+And power of polynomial:
+```swift
+let power = pow(poly, 2)  // P^2(x) = 25 - 20x - 6x^2 + 4x^3 + x^4
+```
+
 # Solving system of polynomial by Bézout matrix
 
 Example:
