@@ -1,0 +1,52 @@
+# Introduction
+
+Polynomial is a abstract struct for algebraic calculation. It conforms to `CollectionType`.
+
+
+# Usage
+
+Define a polynomial:
+```swift
+let poly: Polynomial = [-5, 2, 1]  // -5 + 2x + x^2
+```
+
+Real roots of polynomial:
+```swift
+print(poly.roots)  // [1.449489742783178, -3.449489742783178]
+```
+
+# Solving system of polynomial by Bézout matrix
+
+example:
+
+1. x^2 + 4y^2 + 8y - 12 = 0
+2. x^2 + 16y - 16 = 0
+
+first, rewrite the above equations:
+
+1. x^2 + (4y^2 + 8y - 12) = 0
+2. x^2 + (16y - 16) = 0
+
+and we get two quadratic equations about x
+```swift
+let u0 = 1.0
+let u1 = 0.0
+let u2: Polynomial = [-12, 8, 4]
+let v0 = 1.0
+let v1 = 0.0
+let v2: Polynomial = [-16, 16]
+```
+
+than, we write the equations as Bézout matrix:
+```swift
+let m00 = u2 * v1 - u1 * v2
+let m01 = u2 * v0 - u0 * v2
+let m10 = m01
+let m11 = u1 * v0 - u0 * v1
+```
+
+if the system of polynomial have intersection on (x, y), the determinant of Bézout matrix is equal to zero.
+```swift
+let det = m00 * m11 - m01 * m10
+det.roots  // result of y
+```
