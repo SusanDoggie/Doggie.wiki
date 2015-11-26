@@ -91,7 +91,6 @@ let pets = [
 ]
 
 masters.merge(pets) { $0.pet == $1.name }
-//
 // [
 //     (Master(name: "Marilyn", pet: "Max", sex: Sex.Girl), Pet(name: "Max", sex: Sex.Boy)),
 //     (Master(name: "Angela", pet: "Lucy", sex: Sex.Girl), Pet(name: "Lucy", sex: Sex.Girl)),
@@ -99,5 +98,32 @@ masters.merge(pets) { $0.pet == $1.name }
 //     (Master(name: "Grace", pet: "Maggie", sex: Sex.Girl), Pet(name: "Maggie", sex: Sex.Girl)),
 //     (Master(name: "Marilyn", pet: "Ginger", sex: Sex.Girl), Pet(name: "Ginger", sex: Sex.Girl))
 // ]
-//
+```
+
+Group by method:
+```swift
+print(masters.group { $0.name })
+// [
+//     ("Marilyn", [Master(name: "Marilyn", pet: "Max", sex: Sex.Girl), Master(name: "Marilyn", pet: "Ginger", sex: Sex.Girl)]),
+//     ("Angela", [Master(name: "Angela", pet: "Lucy", sex: Sex.Girl)]),
+//     ("Julia", [Master(name: "Julia", pet: "Jake", sex: Sex.Girl)]),
+//     ("Grace", [Master(name: "Grace", pet: "Maggie", sex: Sex.Girl)])
+// ]
+```
+
+Chunk by method:
+```swift
+print([1, 1, 1, 2, 3, 4, 4, 1, 1].chunk { $0 })
+// [
+//     (1, [1, 1, 1]),
+//     (2, [2]),
+//     (3, [3]),
+//     (4, [4, 4]),
+//     (1, [1, 1])
+// ]
+```
+
+Sorted by:
+```swift
+print([3, 7, 5, 2].sort { $0 })  // [2, 3, 5, 7]
 ```
