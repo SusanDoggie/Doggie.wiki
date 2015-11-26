@@ -27,17 +27,17 @@ let d = poly.derivative  // P'(x) = 2 + 2x
 
 # Solving system of polynomial by Bézout matrix
 
-example:
+Example:
 
 1. x^2 + 4y^2 + 8y - 12 = 0
 2. x^2 + 16y - 16 = 0
 
-first, rewrite the above equations:
+First, rewrite the above equations:
 
 1. x^2 + (4y^2 + 8y - 12) = 0
 2. x^2 + (16y - 16) = 0
 
-and we get two quadratic equations about x
+And we get two quadratic equations about x.
 ```swift
 // (4y^2 + 8y - 12) + 0x + x^2 = 0
 let u0 = 1.0
@@ -50,7 +50,7 @@ let v1 = 0.0
 let v2: Polynomial = [-16, 16]
 ```
 
-than, we write the equations as Bézout matrix:
+Then, we write the equations as Bézout matrix:
 ```swift
 let m00 = u2 * v1 - u1 * v2
 let m01 = u2 * v0 - u0 * v2
@@ -58,7 +58,7 @@ let m10 = m01
 let m11 = u1 * v0 - u0 * v1
 ```
 
-if the system of polynomial have intersections on (x, y), the determinant of Bézout matrix is equal to zero. Hence, we can find roots of `Det(Bézout matrix) = 0` which represent the result of the system of polynomial.
+If the system of polynomial have intersections on (x, y), the determinant of Bézout matrix is equal to zero. Hence, we can find roots of `Det(Bézout matrix) = 0` which represent the result of the system of polynomial.
 ```swift
 let det = m00 * m11 - m01 * m10
 det.roots  // results of y
