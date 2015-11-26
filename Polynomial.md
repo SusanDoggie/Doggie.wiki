@@ -10,6 +10,24 @@ Define a polynomial:
 let poly: Polynomial = [-5, 2, 1]  // -5 + 2x + x^2
 ```
 
+Polynomial arithmetic:
+```swift
+// addition
+let add = poly + [4, 5]  // -1 + 7x + x^2
+
+// subtraction
+let sub = poly - [4, 5]  // -9 - 3x + x^2
+
+// multiplication
+let mul = poly * [4, 5]  // -20 - 17x + 14x^2 + 5x^3
+
+// division
+let div = poly / [4, 5]  // 0.24 + 0.2x
+
+// remainder
+let rem = poly % [4, 5]  // -5.96
+```
+
 Real roots of polynomial:
 ```swift
 print(poly.roots)  // [1.449489742783178, -3.449489742783178]
