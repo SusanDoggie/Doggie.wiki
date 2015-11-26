@@ -63,14 +63,14 @@ First, rewrite the above equations:
 And we get two quadratic equations about x.
 ```swift
 // (4y^2 + 8y - 12) + 0x + x^2 = 0
-let u0 = 1.0
+let u2 = 1.0
 let u1 = 0.0
-let u2: Polynomial = [-12, 8, 4]
+let u0: Polynomial = [-12, 8, 4]
 
 // (16y - 16) + 0x + x^2 = 0
-let v0 = 1.0
+let v2 = 1.0
 let v1 = 0.0
-let v2: Polynomial = [-16, 16]
+let v0: Polynomial = [-16, 16]
 ```
 
 Then, we write the equations as Bézout matrix:
