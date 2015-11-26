@@ -1,6 +1,6 @@
 # Complex struct
 
-Complex type is define as follow:
+Complex type is defined as follow:
 ```swift
 public struct Complex {
     public var real = 0.0
