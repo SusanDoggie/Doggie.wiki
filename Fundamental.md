@@ -133,3 +133,9 @@ Min/Max element by method:
 [3, 7, 5, 2].minElement { $0 % 4 }  // 5
 [3, 7, 5, 2].maxElement { $0 % 4 }  // 3
 ```
+
+Replace all content with other sequence:
+```swift
+var array2 = [4, 3]
+array2.replace(with: array)  // [1, 2, 3, 4]
+```
