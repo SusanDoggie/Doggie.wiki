@@ -20,7 +20,7 @@ Is power of 2:
 print(a.isPower2)  // false
 ```
 
-# Sequence and Collection
+# Sequences and Collections
 
 Return True if all of elements satisfies predicate:
 ```swift
