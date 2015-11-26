@@ -38,7 +38,7 @@ Return collection of result of reduce method (lazy version is provided):
 print(array.scan(0, combine: +))  // [0, 1, 3, 6, 10]
 ```
 
-Concat with other sequence:
+Concat with other sequence (always perform on lazy):
 ```swift
 let concerted = array.concat([5, 6, 7, 8])  // [1, 2, 3, 4, 5, 6, 7, 8]
 ```
@@ -46,4 +46,9 @@ let concerted = array.concat([5, 6, 7, 8])  // [1, 2, 3, 4, 5, 6, 7, 8]
 Pack any `SequenceType` or `GeneratorType` into array:
 ```swift
 let newArray = concerted.array
+```
+
+Collect elements with specific index (lazy version is provided):
+```swift
+let collects = array.collect([1, 3])  // [2, 4]
 ```
