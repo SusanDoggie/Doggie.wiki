@@ -15,6 +15,16 @@ Real roots of polynomial:
 print(poly.roots)  // [1.449489742783178, -3.449489742783178]
 ```
 
+Evaluate value of P(x):
+```swift
+print(poly.eval(7))  // P(7) = 58
+```
+
+Calculate derivative of polynomial:
+```swift
+let d = poly.derivative  // P'(x) = 2 + 2x
+```
+
 # Solving system of polynomial by Bézout matrix
 
 example:
