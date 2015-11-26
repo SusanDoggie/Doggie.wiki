@@ -90,7 +90,7 @@ let pets = [
     Pet(name: "Jake", sex: .Boy),
 ]
 
-masters.merge(pets) { $0.pet == $1.name }
+print(masters.merge(pets) { $0.pet == $1.name })
 // [
 //     (Master(name: "Marilyn", pet: "Max", sex: Sex.Girl), Pet(name: "Max", sex: Sex.Boy)),
 //     (Master(name: "Angela", pet: "Lucy", sex: Sex.Girl), Pet(name: "Lucy", sex: Sex.Girl)),
@@ -125,7 +125,14 @@ print([1, 1, 1, 2, 3, 4, 4, 1, 1].chunk { $0 })
 
 Sorted by method:
 ```swift
-print([3, 7, 5, 2].sort { $0 })  // [2, 3, 5, 7]
+print(masters.sort { $0.name })
+// [
+//     Master(name: "Angela", pet: "Lucy", sex: Sex.Girl),
+//     Master(name: "Grace", pet: "Maggie", sex: Sex.Girl),
+//     Master(name: "Julia", pet: "Jake", sex: Sex.Girl),
+//     Master(name: "Marilyn", pet: "Max", sex: Sex.Girl),
+//     Master(name: "Marilyn", pet: "Ginger", sex: Sex.Girl)
+// ]
 ```
 
 Min/Max element by method:
