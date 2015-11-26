@@ -25,7 +25,7 @@ let c = a + b  // 4.00-2.00𝒊
 print(sin(3 + 2.i)) // 0.53-3.59𝒊
 ```
 
-Here is a list of support functions:
+Here is a list of supported functions:
 
 function | explain
 ----------- | -----------
