@@ -52,3 +52,52 @@ Collect elements with specific index (lazy version is provided):
 ```swift
 let collects = array.collect([1, 3])  // [2, 4]
 ```
+
+Inner join method (lazy version is provided):
+```swift
+enum Sex {
+    
+    case Boy
+    case Girl
+}
+
+struct Master {
+    
+    var name: String
+    var pet: String
+    var sex: Sex
+}
+
+struct Pet {
+    
+    var name: String
+    var sex: Sex
+}
+
+let masters = [
+    Master(name: "Marilyn", pet: "Max", sex: .Girl),
+    Master(name: "Angela", pet: "Lucy", sex: .Girl),
+    Master(name: "Julia", pet: "Jake", sex: .Girl),
+    Master(name: "Grace", pet: "Maggie", sex: .Girl),
+    Master(name: "Marilyn", pet: "Ginger", sex: .Girl)
+]
+
+let pets = [
+    Pet(name: "Max", sex: .Boy),
+    Pet(name: "Lucy", sex: .Girl),
+    Pet(name: "Ginger", sex: .Girl),
+    Pet(name: "Maggie", sex: .Girl),
+    Pet(name: "Jake", sex: .Boy),
+]
+
+masters.merge(pets) { $0.pet == $1.name }
+//
+// [
+//     (Master(name: "Marilyn", pet: "Max", sex: Sex.Girl), Pet(name: "Max", sex: Sex.Boy)),
+//     (Master(name: "Angela", pet: "Lucy", sex: Sex.Girl), Pet(name: "Lucy", sex: Sex.Girl)),
+//     (Master(name: "Julia", pet: "Jake", sex: Sex.Girl), Pet(name: "Jake", sex: Sex.Boy)),
+//     (Master(name: "Grace", pet: "Maggie", sex: Sex.Girl), Pet(name: "Maggie", sex: Sex.Girl)),
+//     (Master(name: "Marilyn", pet: "Ginger", sex: Sex.Girl), Pet(name: "Ginger", sex: Sex.Girl))
+// ]
+//
+```
