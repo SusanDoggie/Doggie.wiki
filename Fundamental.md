@@ -130,6 +130,6 @@ print([3, 7, 5, 2].sort { $0 })  // [2, 3, 5, 7]
 
 Min/Max element by method:
 ```swift
-[3, 7, 5, 2].minElement { $0 % 4 }
-[3, 7, 5, 2].maxElement { $0 % 4 }
+[3, 7, 5, 2].minElement { $0 % 4 }  // 5
+[3, 7, 5, 2].maxElement { $0 % 4 }  // 3
 ```
