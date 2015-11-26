@@ -48,8 +48,8 @@ let m10 = m01
 let m11 = u1 * v0 - u0 * v1
 ```
 
-if the system of polynomial have intersection on (x, y), the determinant of Bézout matrix is equal to zero.
+if the system of polynomial have intersections on (x, y), the determinant of Bézout matrix is equal to zero.
 ```swift
 let det = m00 * m11 - m01 * m10
-det.roots  // result of y
+det.roots  // results of y
 ```
