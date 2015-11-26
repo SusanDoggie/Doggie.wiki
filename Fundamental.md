@@ -123,7 +123,13 @@ print([1, 1, 1, 2, 3, 4, 4, 1, 1].chunk { $0 })
 // ]
 ```
 
-Sorted by:
+Sorted by method:
 ```swift
 print([3, 7, 5, 2].sort { $0 })  // [2, 3, 5, 7]
+```
+
+Min/Max element by method:
+```swift
+[3, 7, 5, 2].minElement { $0 % 4 }
+[3, 7, 5, 2].maxElement { $0 % 4 }
 ```
