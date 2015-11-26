@@ -100,7 +100,7 @@ masters.merge(pets) { $0.pet == $1.name }
 // ]
 ```
 
-Group by method:
+Grouped by method:
 ```swift
 print(masters.group { $0.name })
 // [
@@ -111,7 +111,7 @@ print(masters.group { $0.name })
 // ]
 ```
 
-Chunk by method:
+Chunked by method:
 ```swift
 print([1, 1, 1, 2, 3, 4, 4, 1, 1].chunk { $0 })
 // [
