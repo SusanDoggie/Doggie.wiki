@@ -891,9 +891,33 @@ public func ToPolar(count: Int, _ input: UnsafePointer<Complex>, _ in_stride: In
 
 ```swift
 public func Move<T>(count: Int, _ input: UnsafePointer<T>, _ in_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+input | left vector.
+in_stride | Address stride for input.
+output | output vector.
+out_stride | Address stride for output.
+
+This method copy the input elements to output buffer.
+
+```swift
 public func Move(count: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Move(count: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+real | real part of input complex vector.
+imag | imag part of input complex vector.
+in_stride | Address stride for input.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This method copy the input elements to output buffer.
+
 
 # Conversion
 
