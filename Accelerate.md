@@ -129,6 +129,20 @@ out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
 
+```swift
+public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
+public func Dot(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int) -> Double
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left complex vector.
+left_stride | Address stride for left.
+right | right complex vector.
+right_stride | Address stride for right.
+
+Return dot product of two vectors.
+
 ## Scalar-Complex Vector Operations
 
 ```swift
@@ -827,20 +841,6 @@ out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
 
-
-```swift
-public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
-public func Dot(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int) -> Double
-```
-Parameters | Description
------ | -----
-count | The number of elements to process.
-left | left complex vector.
-left_stride | Address stride for left.
-right | right complex vector.
-right_stride | Address stride for right.
-
-Return dot product of two vectors.
 
 # Matrix
 
