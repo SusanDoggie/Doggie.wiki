@@ -14,7 +14,7 @@ WARNING: Most of function access memory directly with unsafe pointer. Which shou
 # Digital Signal Processing
 # Benchmark
 
-Half length Radix 2 Cooley-Tukey (time in second):
+Half length real to complex Radix 2 Cooley-Tukey (time in second):
 
 Log(n) | vDSP(vDSP_fft_zropD) | Doggie(HalfRadix2CooleyTukey)
 ----- | ----- | -----
@@ -38,7 +38,7 @@ Log(n) | vDSP(vDSP_fft_zropD) | Doggie(HalfRadix2CooleyTukey)
 19 | 0.0222736 | 0.0260269
 20 | 0.0542149 | 0.0558044
 
-Full length real Radix 2 Cooley-Tukey (time in second):
+Full length real to complex Radix 2 Cooley-Tukey (time in second):
 
 Log(n) | Doggie(Radix2CooleyTukey)
 ----- | -----
