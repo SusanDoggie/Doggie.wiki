@@ -1103,6 +1103,16 @@ public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Float>,
 public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
+out_stride | Address stride for output.
+
+Perform full length of Radix 2 Cooley-Tukey algorithm. (Real to Complex)
 
 ```swift
 public func Radix2CooleyTukey(level: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -1110,6 +1120,17 @@ public func DispatchRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Float>, 
 public func Radix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func DispatchRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+real | real part of complex input vector.
+imag | imag part of complex input vector.
+in_stride | Address stride for input.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
+out_stride | Address stride for output.
+
+Perform Radix 2 Cooley-Tukey algorithm.
 
 ```swift
 public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Float>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -1117,6 +1138,16 @@ public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<
 public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
+out_stride | Address stride for output.
+
+Perform full length of inverse Radix 2 Cooley-Tukey algorithm. (Real to Complex)
 
 ```swift
 public func InverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -1124,6 +1155,17 @@ public func DispatchInverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<F
 public func InverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func DispatchInverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+real | real part of complex input vector.
+imag | imag part of complex input vector.
+in_stride | Address stride for input.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
+out_stride | Address stride for output.
+
+Perform inverse Radix 2 Cooley-Tukey algorithm.
 
 ```swift
 public func Radix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Float>, _ in_stride_row: Int, _ in_stride_col: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride_row: Int, _ out_stride_col: Int, _ treal: UnsafeMutablePointer<Float>, _ timag: UnsafeMutablePointer<Float>, _ temp_stride_row: Int, _ temp_stride_col: Int)
