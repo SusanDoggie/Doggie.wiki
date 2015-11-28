@@ -1,9 +1,8 @@
-"Home":Home
-"Fundamental":Fundamental
-"Complex number":Complex+number
-"Polynomial":Polynomial
-"Fourier and Signal Processing":Fourier+and+Signal+Processing
-"Accelerate":Accelerate
-* "Benchmark":Accelerate+Benchmark
-
-"LICENSE":LICENSE
+* "Home":Home
+* "Fundamental":Fundamental
+* "Complex number":Complex+number
+* "Polynomial":Polynomial
+* "Fourier and Signal Processing":Fourier+and+Signal+Processing
+* "Accelerate":Accelerate
+** "Benchmark":Accelerate+Benchmark
+* "LICENSE":LICENSE
