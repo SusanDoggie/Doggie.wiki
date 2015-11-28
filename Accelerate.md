@@ -1141,21 +1141,21 @@ public func mulAdd(a: [Double], _ b: [Double], _ c: [Double]) -> [Double]
 public func mulSub(a: [Double], _ b: [Double], _ c: [Double]) -> [Double]
 public func dot(a: [Float], _ b: [Float]) -> Float
 public func dot(a: [Double], _ b: [Double]) -> Double
-public func add(lhs: [Complex], _ rhs: [Complex]) -> <<error type>>
-public func sub(lhs: [Complex], _ rhs: [Complex]) -> <<error type>>
-public func mul(lhs: [Complex], _ rhs: [Complex]) -> <<error type>>
-public func mulAdd(a: [Complex], _ b: [Complex], _ c: [Complex]) -> <<error type>>
-public func mulSub(a: [Complex], _ b: [Complex], _ c: [Complex]) -> <<error type>>
-public func mulConj(lhs: [Complex], _ rhs: [Complex]) -> <<error type>>
-public func div(lhs: [Complex], _ rhs: [Complex]) -> <<error type>>
+public func add(lhs: [Complex], _ rhs: [Complex])
+public func sub(lhs: [Complex], _ rhs: [Complex])
+public func mul(lhs: [Complex], _ rhs: [Complex])
+public func mulAdd(a: [Complex], _ b: [Complex], _ c: [Complex])
+public func mulSub(a: [Complex], _ b: [Complex], _ c: [Complex])
+public func mulConj(lhs: [Complex], _ rhs: [Complex])
+public func div(lhs: [Complex], _ rhs: [Complex])
 public func transpose<T>(row: Int, _ column: Int, _ data: [T]) -> [T]
-public func Radix2CooleyTukey(buffer: [Complex]) -> <<error type>>
-public func InverseRadix2CooleyTukey(buffer: [Complex]) -> <<error type>>
-public func Radix2FiniteImpulseFilter(signal: [Complex], _ kernel: [Complex]) -> <<error type>>
+public func Radix2CooleyTukey(buffer: [Complex])
+public func InverseRadix2CooleyTukey(buffer: [Complex])
+public func Radix2FiniteImpulseFilter(signal: [Complex], _ kernel: [Complex])
 public func Radix2CircularConvolve(signal: [Double], _ kernel: [Double]) -> [Double]
-public func Radix2CircularConvolve(signal: [Complex], _ kernel: [Complex]) -> <<error type>>
+public func Radix2CircularConvolve(signal: [Complex], _ kernel: [Complex])
 public func Radix2PowerCircularConvolve(signal: [Double], _ n: Double) -> [Double]
-public func Radix2PowerCircularConvolve(signal: [Complex], _ n: Double) -> <<error type>>
+public func Radix2PowerCircularConvolve(signal: [Complex], _ n: Double)
 public func NumberTheoreticTransform(buffer: [UInt32]) -> [UInt32]
 public func InverseNumberTheoreticTransform(buffer: [UInt32]) -> [UInt32]
 public func Radix2CircularConvolve(signal: [UInt32], _ kernel: [UInt32]) -> [UInt32]
