@@ -1157,18 +1157,91 @@ Perform inverse Radix 2 Cooley-Tukey algorithm.
 
 ```swift
 public func HalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func HalfInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int)
-public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func DispatchHalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+output | complex output vector.
+out_stride | Address stride for output.
+
+Perform half length of Radix 2 Cooley-Tukey algorithm. (Real to Complex)
+
+```swift
+public func HalfInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int)
 public func DispatchHalfInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int)
+```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | complex input vector.
+in_stride | Address stride for input.
+output | real output vector.
+out_stride | Address stride for output.
+temp | complex temp vector.
+tp_stride | Address stride for temp.
+
+Perform half length of inverse Radix 2 Cooley-Tukey algorithm. (Complex to Real)
+
+Remark: method can compute in-place with input and temp buffers.
+
+```swift
+public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+output | complex output vector.
+out_stride | Address stride for output.
+
+Perform full length of Radix 2 Cooley-Tukey algorithm. (Real to Complex)
+
+```swift
+public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | complex input vector.
+in_stride | Address stride for input.
+output | complex output vector.
+out_stride | Address stride for output.
+
+Perform Radix 2 Cooley-Tukey algorithm.
+
+```swift
+public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+output | complex output vector.
+out_stride | Address stride for output.
+
+Perform full length of inverse Radix 2 Cooley-Tukey algorithm. (Real to Complex)
+
+```swift
+public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | complex input vector.
+in_stride | Address stride for input.
+output | complex output vector.
+out_stride | Address stride for output.
+
+Perform inverse Radix 2 Cooley-Tukey algorithm.
 
 ## 2-D Radix 2 Cooley-Tukey algorithm
 
