@@ -518,6 +518,29 @@ out_stride | Address stride for output.
 This performs the following operation: Out[index] = Left[index] / Right[index]
 
 ```swift
+public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+
+```swift
 public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
 public func Dot(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int) -> Double
 ```
@@ -546,6 +569,8 @@ public func ToRect(count: Int, _ rho: UnsafePointer<Float>, _ theta: UnsafePoint
 public func ToPolar(count: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ rho: UnsafeMutablePointer<Float>, _ theta: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func ToRect(count: Int, _ rho: UnsafePointer<Double>, _ theta: UnsafePointer<Double>, _ in_stride: Int, _ real: UnsafeMutablePointer<Double>, _ imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func ToPolar(count: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ rho: UnsafeMutablePointer<Double>, _ theta: UnsafeMutablePointer<Double>, _ out_stride: Int)
+public func ToRect(count: Int, _ rho: UnsafePointer<Double>, _ theta: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func ToPolar(count: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, rho: UnsafeMutablePointer<Double>, theta: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 
 # Memory
@@ -634,6 +659,40 @@ public func DispatchParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ input: 
 public func DispatchParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ in_rows_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int, _ out_rows_stride: Int)
 public func DispatchParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ in_rows_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int, _ out_rows_stride: Int)
 public func DispatchParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ in_rows_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int, _ out_rows_stride: Int)
+public func HalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func HalfInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int)
+public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Radix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func InverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func DispatchHalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func DispatchHalfInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int)
+public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func DispatchRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func DispatchInverseRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+public func Radix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func InverseRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func DispatchRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func DispatchInverseRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func HalfRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Double>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func HalfInverseRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func DispatchHalfRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Double>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func DispatchHalfInverseRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Complex>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func Radix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Double>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func DispatchRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Double>, _ in_stride_row: Int, _ in_stride_col: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride_row: Int, _ out_stride_col: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride_row: Int, _ temp_stride_col: Int)
+public func ParallelHalfRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func ParallelHalfInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, out_rows_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int, tp_rows_stride: Int)
+public func ParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func ParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func ParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func ParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func DispatchParallelHalfRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func DispatchParallelHalfInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, out_rows_stride: Int, temp: UnsafePointer<Complex>, tp_stride: Int, tp_rows_stride: Int)
+public func DispatchParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func DispatchParallelRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func DispatchParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
+public func DispatchParallelInverseRadix2CooleyTukey(rows: Int, _ level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, in_rows_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, out_rows_stride: Int)
 ```
 
 # Convolution
@@ -659,6 +718,10 @@ public func DispatchRadix2PowerCircularConvolve(level: Int, _ input: UnsafePoint
 public func DispatchRadix2PowerCircularConvolve(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ n: Double, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, _ temp: UnsafeMutablePointer<Double>, _ temp_stride: Int)
 public func DispatchRadix2PowerCircularConvolve(level: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ n: Float, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int, _ treal: UnsafeMutablePointer<Float>, _ timag: UnsafeMutablePointer<Float>, _ temp_stride: Int)
 public func DispatchRadix2PowerCircularConvolve(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ n: Double, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int, _ treal: UnsafeMutablePointer<Double>, _ timag: UnsafeMutablePointer<Double>, _ temp_stride: Int)
+public func Radix2CircularConvolve(level: Int, _ signal: UnsafePointer<Complex>, _ signal_stride: Int, _ kernel: UnsafePointer<Complex>, _ kernel_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride: Int)
+public func DispatchRadix2CircularConvolve(level: Int, _ signal: UnsafePointer<Complex>, _ signal_stride: Int, _ kernel: UnsafePointer<Complex>, _ kernel_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride: Int)
+public func Radix2PowerCircularConvolve(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ n: Double, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride: Int)
+public func DispatchRadix2PowerCircularConvolve(level: Int, _ input: UnsafePointer<Complex>, _ in_stride: Int, _ n: Double, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int, _ temp: UnsafeMutablePointer<Complex>, _ temp_stride: Int)
 ```
 
 # Number Theoretic Transform
