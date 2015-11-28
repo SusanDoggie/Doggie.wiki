@@ -24,6 +24,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
@@ -41,6 +42,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
@@ -58,6 +60,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
@@ -75,6 +78,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mod<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
@@ -92,6 +96,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] % Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ c: UnsafePointer<Float>, _ c_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -110,6 +115,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ c: UnsafePointer<Float>, _ c_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -128,6 +134,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
@@ -162,6 +169,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -180,6 +188,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -198,6 +207,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -218,6 +228,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -238,6 +249,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -256,6 +268,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -271,6 +284,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -286,6 +300,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -301,6 +316,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -318,6 +334,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -335,6 +352,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -350,6 +368,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ## Complex-Scalar Vector Operations
 
@@ -370,6 +389,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -388,6 +408,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -406,6 +427,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -426,6 +448,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -446,6 +469,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -464,6 +488,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -482,6 +507,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -497,6 +523,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -512,6 +539,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -527,6 +555,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -544,6 +573,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -561,6 +591,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -576,6 +607,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -591,6 +623,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 
 ## Complex Vector Operations
@@ -613,6 +646,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -632,6 +666,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -651,6 +686,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -672,6 +708,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -693,6 +730,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -712,6 +750,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
@@ -731,6 +770,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -746,6 +786,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -761,6 +802,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -776,6 +818,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -793,6 +836,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -810,6 +854,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -825,6 +870,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 ```swift
 public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
@@ -840,6 +886,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+Remark: method can compute in-place with input and output buffers.
 
 
 # Matrix
