@@ -1151,7 +1151,7 @@ public func div(lhs: [Complex], _ rhs: [Complex]) -> [Complex]
 public func transpose<T>(row: Int, _ column: Int, _ data: [T]) -> [T]
 public func Radix2CooleyTukey(buffer: [Complex]) -> [Complex]
 public func InverseRadix2CooleyTukey(buffer: [Complex]) -> [Complex]
-public func Radix2FiniteImpulseFilter(signal: [Complex], _ kernel: [Complex])
+public func Radix2FiniteImpulseFilter(signal: [Complex], _ kernel: [Complex]) -> [Complex]
 public func Radix2CircularConvolve(signal: [Double], _ kernel: [Double]) -> [Double]
 public func Radix2CircularConvolve(signal: [Complex], _ kernel: [Complex]) -> [Complex]
 public func Radix2PowerCircularConvolve(signal: [Double], _ n: Double) -> [Double]
