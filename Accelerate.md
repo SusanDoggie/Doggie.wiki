@@ -846,9 +846,35 @@ This performs the following operation: Out[index] = Left[index] / Right[index]
 
 ```swift
 public func Transpose<T>(row: Int, _ column: Int, _ input: UnsafePointer<T>, _ in_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+row | The number of elements in a row.
+column | The number of elements in a column.
+input | left vector.
+in_stride | Address stride for input.
+output | output vector.
+out_stride | Address stride for output.
+
+This method transpose the matrix.
+
+```swift
 public func Transpose(row: Int, _ column: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Transpose(row: Int, _ column: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+row | The number of elements in a row.
+column | The number of elements in a column.
+real | real part of input complex vector.
+imag | imag part of input complex vector.
+in_stride | Address stride for input.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This method transpose the matrix.
+
 
 # Complex Number
 
