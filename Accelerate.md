@@ -6,9 +6,12 @@ WARNING: Most of function access memory directly via unsafe pointer. Which shoul
 
 # Basic Arithmetic
 
+## Scalar Vector Operations
+
 ```swift
 public func Add<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
 public func Add(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
+public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 Parameters | Description
 ----- | -----
@@ -25,6 +28,7 @@ This performs the following operation: Out[index] = Left[index] + Right[index]
 ```swift
 public func Sub<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
 public func Sub(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
+public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 Parameters | Description
 ----- | -----
@@ -41,6 +45,7 @@ This performs the following operation: Out[index] = Left[index] - Right[index]
 ```swift
 public func Mul<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
 public func Mul(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
+public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 Parameters | Description
 ----- | -----
@@ -57,6 +62,7 @@ This performs the following operation: Out[index] = Left[index] * Right[index]
 ```swift
 public func Div<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
 public func Div(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
+public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 Parameters | Description
 ----- | -----
@@ -73,6 +79,7 @@ This performs the following operation: Out[index] = Left[index] / Right[index]
 ```swift
 public func Mod<T : IntegerType>(count: Int, _ left: UnsafePointer<T>, _ left_stride: Int, _ right: UnsafePointer<T>, _ right_stride: Int, _ output: UnsafeMutablePointer<T>, _ out_stride: Int)
 public func Mod(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
+public func Mod(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
 Parameters | Description
 ----- | -----
@@ -88,54 +95,429 @@ This performs the following operation: Out[index] = Left[index] % Right[index]
 
 ```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ c: UnsafePointer<Float>, _ c_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ c: UnsafePointer<Float>, _ c_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Add(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Sub(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Mul(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulAdd(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Div(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Add(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Add(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
-public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
-public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
-public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
-public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
-public func Mod(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Double>, _ c_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ c: UnsafePointer<Float>, _ c_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Double>, _ c_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+
+## Scalar-Complex Vector Operations
+
+public func Add(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
+public func Sub(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
+public func Mul(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
+public func MulAdd(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ breal: UnsafePointer<Double>, _ bimag: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+breal | real part of vector B.
+bimag | imag part of vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ a: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ breal: UnsafePointer<Double>, _ bimag: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+breal | real part of vector B.
+bimag | imag part of vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+public func Div(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
+```swift
+
+## Complex-Scalar Vector Operations
+
+public func Add(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Add(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
+public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Sub(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
+public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Mul(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
+public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulAdd(count: Int, _ areal: UnsafePointer<Double>, _ aimag: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+areal | real part of vector A.
+aimag | imag part of vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ b: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulSub(count: Int, _ areal: UnsafePointer<Double>, _ aimag: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+areal | real part of vector A.
+aimag | imag part of vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulConj(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
+```swift
+public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Div(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
+```swift
+
+## Complex Vector Operations
+
+public func Add(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Add(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
+public func Sub(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Sub(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
+public func Mul(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Mul(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
+public func MulAdd(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulAdd(count: Int, _ areal: UnsafePointer<Double>, _ aimag: UnsafePointer<Double>, _ a_stride: Int, _ breal: UnsafePointer<Double>, _ bimag: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+areal | real part of vector A.
+aimag | imag part of vector A.
+a_stride | Address stride for a.
+breal | real part of vector B.
+bimag | imag part of vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ areal: UnsafePointer<Float>, _ aimag: UnsafePointer<Float>, _ a_stride: Int, _ breal: UnsafePointer<Float>, _ bimag: UnsafePointer<Float>, _ b_stride: Int, _ creal: UnsafePointer<Float>, _ cimag: UnsafePointer<Float>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulSub(count: Int, _ areal: UnsafePointer<Double>, _ aimag: UnsafePointer<Double>, _ a_stride: Int, _ breal: UnsafePointer<Double>, _ bimag: UnsafePointer<Double>, _ b_stride: Int, _ creal: UnsafePointer<Double>, _ cimag: UnsafePointer<Double>, _ c_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+areal | real part of vector A.
+aimag | imag part of vector A.
+a_stride | Address stride for a.
+breal | real part of vector B.
+bimag | imag part of vector B.
+b_stride | Address stride for b.
+creal | real part of vector C.
+cimag | imag part of vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+public func MulConj(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func MulConj(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
+```swift
+public func Div(count: Int, _ lreal: UnsafePointer<Float>, _ limag: UnsafePointer<Float>, _ left_stride: Int, _ rreal: UnsafePointer<Float>, _ rimag: UnsafePointer<Float>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride: Int)
 public func Div(count: Int, _ lreal: UnsafePointer<Double>, _ limag: UnsafePointer<Double>, _ left_stride: Int, _ rreal: UnsafePointer<Double>, _ rimag: UnsafePointer<Double>, _ right_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+lreal | real part of left complex vector.
+limag | imag part of left complex vector.
+left_stride | Address stride for left.
+rreal | real part of right complex vector.
+rimag | imag part of right complex vector.
+right_stride | Address stride for right.
+_real | real part of output complex vector.
+_imag | imag part of output complex vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
+```swift
 public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
 public func Dot(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int) -> Double
 ```
