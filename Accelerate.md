@@ -171,8 +171,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
@@ -191,8 +191,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
@@ -211,8 +211,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
@@ -275,8 +275,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
@@ -403,8 +403,8 @@ limag | imag part of left complex vector.
 left_stride | Address stride for left.
 right | right vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
@@ -423,8 +423,8 @@ limag | imag part of left complex vector.
 left_stride | Address stride for left.
 right | right vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
@@ -443,8 +443,8 @@ limag | imag part of left complex vector.
 left_stride | Address stride for left.
 right | right vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
@@ -507,8 +507,8 @@ limag | imag part of left complex vector.
 left_stride | Address stride for left.
 right | right vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
@@ -527,8 +527,8 @@ limag | imag part of left complex vector.
 left_stride | Address stride for left.
 right | right vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
@@ -674,8 +674,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
@@ -695,8 +695,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
@@ -716,8 +716,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
@@ -783,8 +783,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
@@ -804,8 +804,8 @@ left_stride | Address stride for left.
 rreal | real part of right complex vector.
 rimag | imag part of right complex vector.
 right_stride | Address stride for right.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
@@ -960,11 +960,11 @@ Parameters | Description
 ----- | -----
 row | The number of elements in a row.
 column | The number of elements in a column.
-real | real part of input complex vector.
-imag | imag part of input complex vector.
+real | real part of complex input vector.
+imag | imag part of complex input vector.
 in_stride | Address stride for input.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This method transpose the matrix.
@@ -1003,11 +1003,11 @@ public func Move(count: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointe
 Parameters | Description
 ----- | -----
 count | The number of elements to process.
-real | real part of input complex vector.
-imag | imag part of input complex vector.
+real | real part of complex input vector.
+imag | imag part of complex input vector.
 in_stride | Address stride for input.
-_real | real part of output complex vector.
-_imag | imag part of output complex vector.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
 out_stride | Address stride for output.
 
 This method copy the input elements to output buffer.
@@ -1050,6 +1050,16 @@ public func DispatchHalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Flo
 public func HalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 public func DispatchHalfRadix2CooleyTukey(level: Int, _ input: UnsafePointer<Double>, _ in_stride: Int, _ _real: UnsafeMutablePointer<Double>, _ _imag: UnsafeMutablePointer<Double>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+input | real input vector.
+in_stride | Address stride for input.
+_real | real part of complex output vector.
+_imag | imag part of complex output vector.
+out_stride | Address stride for output.
+
+Perform half length of Radix 2 Cooley-Tukey algorithm. (Real to Complex)
 
 ```swift
 public func HalfInverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Float>, _ imag: UnsafePointer<Float>, _ in_stride: Int, _ output: UnsafeMutablePointer<Float>, _ out_stride: Int, _ treal: UnsafeMutablePointer<Float>, _ timag: UnsafeMutablePointer<Float>, _ tp_stride: Int)
@@ -1057,6 +1067,21 @@ public func DispatchHalfInverseRadix2CooleyTukey(level: Int, _ real: UnsafePoint
 public func HalfInverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, _ treal: UnsafeMutablePointer<Double>, _ timag: UnsafeMutablePointer<Double>, _ tp_stride: Int)
 public func DispatchHalfInverseRadix2CooleyTukey(level: Int, _ real: UnsafePointer<Double>, _ imag: UnsafePointer<Double>, _ in_stride: Int, _ output: UnsafeMutablePointer<Double>, _ out_stride: Int, _ treal: UnsafeMutablePointer<Double>, _ timag: UnsafeMutablePointer<Double>, _ tp_stride: Int)
 ```
+Parameters | Description
+----- | -----
+level | Log2(length of input).
+real | real part of complex input vector.
+imag | imag part of complex input vector.
+in_stride | Address stride for input.
+output | real output vector.
+out_stride | Address stride for output.
+treal | real part of complex temp vector.
+timag | imag part of complex temp vector.
+tp_stride | Address stride for temp.
+
+Perform half length of inverse Radix 2 Cooley-Tukey algorithm. (Complex to Real)
+
+Remark: method can compute in-place with input and temp buffers.
 
 ```swift
 public func HalfRadix2CooleyTukey(levelRow: Int, _ levelCol: Int, _ input: UnsafePointer<Float>, _ in_stride_row: Int, _ in_stride_col: Int, _ _real: UnsafeMutablePointer<Float>, _ _imag: UnsafeMutablePointer<Float>, _ out_stride_row: Int, _ out_stride_col: Int, _ treal: UnsafeMutablePointer<Float>, _ timag: UnsafeMutablePointer<Float>, _ temp_stride_row: Int, _ temp_stride_col: Int)
