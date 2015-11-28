@@ -243,6 +243,100 @@ out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
 
+```swift
+public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
+public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
+public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
+public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
 ## Complex-Scalar Vector Operations
 
 ```swift
@@ -374,6 +468,116 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
+```swift
+public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
+public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
+public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
+public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
+public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
+public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
+```swift
+public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
 
 ## Complex Vector Operations
 
@@ -515,27 +719,114 @@ out_stride | Address stride for output.
 This performs the following operation: Out[index] = Left[index] / Right[index]
 
 ```swift
-public func Add(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Sub(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Mul(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func MulAdd(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func MulSub(count: Int, _ a: UnsafePointer<Double>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Div(count: Int, _ left: UnsafePointer<Double>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Double>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
-public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Double>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 public func Add(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] + Right[index]
+
+```swift
 public func Sub(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] - Right[index]
+
+```swift
 public func Mul(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] * Right[index]
+
+```swift
 public func MulAdd(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
+```swift
 public func MulSub(count: Int, _ a: UnsafePointer<Complex>, _ a_stride: Int, _ b: UnsafePointer<Complex>, _ b_stride: Int, _ c: UnsafePointer<Complex>, _ c_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+a | vector A.
+a_stride | Address stride for a.
+b | vector B.
+b_stride | Address stride for b.
+c | vector C.
+c_stride | Address stride for c.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
+```swift
 public func MulConj(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
+```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
+```swift
 public func Div(count: Int, _ left: UnsafePointer<Complex>, _ left_stride: Int, _ right: UnsafePointer<Complex>, _ right_stride: Int, _ output: UnsafeMutablePointer<Complex>, _ out_stride: Int)
 ```
+Parameters | Description
+----- | -----
+count | The number of elements to process.
+left | left vector.
+left_stride | Address stride for left.
+right | right vector.
+right_stride | Address stride for right.
+output | output vector.
+out_stride | Address stride for output.
+
+This performs the following operation: Out[index] = Left[index] / Right[index]
+
 
 ```swift
 public func Dot(count: Int, _ left: UnsafePointer<Float>, _ left_stride: Int, _ right: UnsafePointer<Float>, _ right_stride: Int) -> Float
