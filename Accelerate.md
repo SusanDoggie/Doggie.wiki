@@ -24,6 +24,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -42,6 +43,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -60,6 +62,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -78,6 +81,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -96,6 +100,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] % Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -115,6 +120,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -134,6 +140,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -169,6 +176,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -188,6 +196,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -207,6 +216,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -228,6 +238,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -249,6 +260,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -268,6 +280,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -284,6 +297,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -300,6 +314,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -316,6 +331,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -334,6 +350,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -352,6 +369,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -368,6 +386,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ## Complex-Scalar Vector Operations
@@ -389,6 +408,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -408,6 +428,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -427,6 +448,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -448,6 +470,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -469,6 +492,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -488,6 +512,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -507,6 +532,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -523,6 +549,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -539,6 +566,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -555,6 +583,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -573,6 +602,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -591,6 +621,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -607,6 +638,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -623,6 +655,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 
@@ -646,6 +679,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -666,6 +700,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -686,6 +721,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -708,6 +744,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -730,6 +767,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -750,6 +788,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -770,6 +809,7 @@ _imag | imag part of output complex vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -786,6 +826,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] + Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -802,6 +843,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] - Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -818,6 +860,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -836,6 +879,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] + C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -854,6 +898,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = A[index] * B[index] - C[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -870,6 +915,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Conj(Left[index]) * Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 ```swift
@@ -886,6 +932,7 @@ output | output vector.
 out_stride | Address stride for output.
 
 This performs the following operation: Out[index] = Left[index] / Right[index]
+
 Remark: method can compute in-place with input and output buffers.
 
 
