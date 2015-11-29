@@ -17,6 +17,6 @@ NSString.exchangeInstanceMethodImplementations("description", to: "myDescription
 
 let str: NSString = "Hello, Doggie"
 
-print(str.description)  // "myDescription: Hello, Playground"
+print(str.description)  // "myDescription: Hello, Doggie"
 
 ```
