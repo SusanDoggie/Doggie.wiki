@@ -5,4 +5,5 @@
 * "Fourier and Signal Processing":Fourier+and+Signal+Processing
 * "Accelerate":Accelerate
 ** "Benchmark":Accelerate+Benchmark
+* "SDAspects":SDAspects
 * "LICENSE":LICENSE
