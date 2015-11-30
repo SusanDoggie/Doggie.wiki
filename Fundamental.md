@@ -146,3 +146,191 @@ Replace all content with other sequence:
 var array2 = [4, 3]
 array2.replace(with: array)  // [1, 2, 3, 4]
 ```
+
+# Data Structure
+
+## Directed Graph
+
+```swift
+public struct Graph<Node : Hashable, Link> : CollectionType {
+
+    /// Create an empty graph.
+    public init()
+
+    /// The number of links in the graph.
+    ///
+    /// - Complexity: O(`count of from nodes`).
+    public var count: Int { get }
+
+    /// - Complexity: O(1).
+    public func generate() -> GraphGenerator<Node, Link>
+
+    /// The position of the first element in a non-empty dictionary.
+    ///
+    /// Identical to `endIndex` in an empty dictionary.
+    ///
+    /// - Complexity: Amortized O(1).
+    public var startIndex: GraphIndex<Node, Link> { get }
+
+    /// The collection's "past the end" position.
+    ///
+    /// `endIndex` is not a valid argument to `subscript`, and is always
+    /// reachable from `startIndex` by zero or more applications of
+    /// `successor()`.
+    ///
+    /// - Complexity: Amortized O(1).
+    public var endIndex: GraphIndex<Node, Link> { get }
+
+    public subscript (idx: GraphIndex<Node, Link>) -> (from: Node, to: Node, Link) { get }
+
+    public subscript (from fromNode: Node, to toNode: Node) -> Link? { get set }
+
+    /// Return `true` iff it has link from `fromNode` to `toNode`.
+    ///
+    /// - Complexity: Amortized O(1).
+    @warn_unused_result
+    public func isLinked(from fromNode: Node, to toNode: Node) -> Bool
+
+    /// - Complexity: Amortized O(1).
+    @warn_unused_result
+    public func linkValue(from fromNode: Node, to toNode: Node) -> Link?
+
+    /// - Complexity: Amortized O(1).
+    public mutating func updateLink(from fromNode: Node, to toNode: Node, with link: Link) -> Link?
+
+    /// - Complexity: Amortized O(1).
+    public mutating func removeLink(from fromNode: Node, to toNode: Node) -> Link?
+
+    /// `true` iff `self` contains `node`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    @warn_unused_result
+    public func contains(node: Node) -> Bool
+
+    /// `true` iff `count == 0`.
+    public var isEmpty: Bool { get }
+
+    /// Remove a node with all connections with it.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public mutating func removeNode(node: Node)
+
+    /// Remove all elements.
+    ///
+    /// - parameter keepCapacity: If `true`, the operation preserves the
+    ///   storage capacity that the collection has, otherwise the underlying
+    ///   storage is released.  The default is `false`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public mutating func removeAll(keepCapacity: Bool = default)
+
+    /// A collection containing just the links of `self`.
+    public var links: LazyMapCollection<Graph<Node, Link>, Link> { get }
+
+    /// A set containing just the nodes of `self`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public var nodes: Set<Node> { get }
+
+    /// A set of nodes which has connection with `nearNode`.
+    @warn_unused_result
+    public func nodes(near nearNode: Node) -> Set<Node>
+
+    /// A collection of nodes which connected from `fromNode`.
+    @warn_unused_result
+    public func nodes(from fromNode: Node) -> AnyForwardCollection<(Node, Link)>
+
+    /// A collection of nodes which connected to `toNode`.
+    @warn_unused_result
+    public func nodes(to toNode: Node) -> AnyForwardCollection<(Node, Link)>
+}
+```
+
+## Undirected Graph
+
+```swift
+public struct UndirectedGraph<Node : Hashable, Link> : CollectionType {
+
+    /// Create an empty graph.
+    public init()
+
+    /// The number of links in the graph.
+    ///
+    /// - Complexity: O(`count of from nodes`).
+    public var count: Int { get }
+
+    /// - Complexity: O(1).
+    public func generate() -> UndirectedGraphGenerator<Node, Link>
+
+    /// The position of the first element in a non-empty dictionary.
+    ///
+    /// Identical to `endIndex` in an empty dictionary.
+    ///
+    /// - Complexity: Amortized O(1).
+    public var startIndex: UndirectedGraphIndex<Node, Link> { get }
+
+    /// The collection's "past the end" position.
+    ///
+    /// `endIndex` is not a valid argument to `subscript`, and is always
+    /// reachable from `startIndex` by zero or more applications of
+    /// `successor()`.
+    ///
+    /// - Complexity: Amortized O(1).
+    public var endIndex: UndirectedGraphIndex<Node, Link> { get }
+
+    public subscript (idx: UndirectedGraphIndex<Node, Link>) -> (Node, Node, Link) { get }
+
+    public subscript (fromNode: Node, toNode: Node) -> Link? { get set }
+
+    /// Return `true` iff it has link with `fromNode` and `toNode`.
+    ///
+    /// - Complexity: Amortized O(1).
+    @warn_unused_result
+    public func isLinked(fromNode: Node, _ toNode: Node) -> Bool
+
+    /// - Complexity: Amortized O(1).
+    @warn_unused_result
+    public func linkValue(fromNode: Node, _ toNode: Node) -> Link?
+
+    /// - Complexity: Amortized O(1).
+    public mutating func updateLink(fromNode: Node, _ toNode: Node, with link: Link) -> Link?
+
+    /// - Complexity: Amortized O(1).
+    public mutating func removeLink(fromNode: Node, _ toNode: Node) -> Link?
+
+    /// `true` iff `self` contains `node`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    @warn_unused_result
+    public func contains(node: Node) -> Bool
+
+    /// `true` iff `count == 0`.
+    public var isEmpty: Bool { get }
+
+    /// Remove a node with all connections with it.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public mutating func removeNode(node: Node)
+
+    /// Remove all elements.
+    ///
+    /// - parameter keepCapacity: If `true`, the operation preserves the
+    ///   storage capacity that the collection has, otherwise the underlying
+    ///   storage is released.  The default is `false`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public mutating func removeAll(keepCapacity: Bool = default)
+
+    /// A collection containing just the links of `self`.
+    public var links: LazyMapCollection<UndirectedGraph<Node, Link>, Link> { get }
+
+    /// A set containing just the nodes of `self`.
+    ///
+    /// - Complexity: O(`count of nodes`).
+    public var nodes: Set<Node> { get }
+
+    /// A collection of nodes which has connection with `nearNode`.
+    @warn_unused_result
+    public func nodes(near nearNode: Node) -> ConcatCollection<AnyForwardCollection<(Node, Link)>, AnyForwardCollection<(Node, Link)>>
+}
+```
