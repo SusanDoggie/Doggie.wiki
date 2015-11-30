@@ -181,8 +181,10 @@ public struct Graph<Node : Hashable, Link> : CollectionType {
     /// - Complexity: Amortized O(1).
     public var endIndex: GraphIndex<Node, Link> { get }
 
+    /// - Complexity: Amortized O(1).
     public subscript (idx: GraphIndex<Node, Link>) -> (from: Node, to: Node, Link) { get }
 
+    /// - Complexity: Amortized O(1).
     public subscript (from fromNode: Node, to toNode: Node) -> Link? { get set }
 
     /// Return `true` iff it has link from `fromNode` to `toNode`.
@@ -278,8 +280,10 @@ public struct UndirectedGraph<Node : Hashable, Link> : CollectionType {
     /// - Complexity: Amortized O(1).
     public var endIndex: UndirectedGraphIndex<Node, Link> { get }
 
+    /// - Complexity: Amortized O(1).
     public subscript (idx: UndirectedGraphIndex<Node, Link>) -> (Node, Node, Link) { get }
 
+    /// - Complexity: Amortized O(1).
     public subscript (fromNode: Node, toNode: Node) -> Link? { get set }
 
     /// Return `true` iff it has link with `fromNode` and `toNode`.
