@@ -43,12 +43,12 @@ Concat with other sequence (always perform on lazy):
 let concated = array.concat([5, 6, 7, 8])  // [1, 2, 3, 4, 5, 6, 7, 8]
 ```
 
-Pack any `SequenceType` or `GeneratorType` into array:
+Pack any `SequenceType` into array:
 ```swift
 let newArray = concerted.array
 ```
 
-Collect elements with specific index (lazy version is provided):
+Collect elements with specific index (always perform on lazy):
 ```swift
 let collects = array.collect([1, 3])  // [2, 4]
 ```
