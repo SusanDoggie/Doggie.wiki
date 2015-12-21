@@ -335,6 +335,6 @@ public struct UndirectedGraph<Node : Hashable, Link> : CollectionType {
 
     /// A collection of nodes which has connection with `nearNode`.
     @warn_unused_result
-    public func nodes(near nearNode: Node) -> ConcatCollection<AnyForwardCollection<(Node, Link)>, AnyForwardCollection<(Node, Link)>>
+    public func nodes(near nearNode: Node) -> AnyForwardCollection<(Node, Link)>
 }
 ```
