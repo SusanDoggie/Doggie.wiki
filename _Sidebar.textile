@@ -4,6 +4,5 @@
 * "Polynomial":Polynomial
 * "Fourier and Signal Processing":Fourier+and+Signal+Processing
 * "Accelerate":Accelerate
-** "Benchmark":Accelerate+Benchmark
 * "Aspect-oriented programming":AOP
 * "LICENSE":LICENSE
